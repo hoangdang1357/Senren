@@ -1,14 +1,17 @@
-#typeans {
-  font-family: Gothic !important;
-  font-size: 30px !important;
-  text-align: center !important;
+@font-face {
+  font-family: klee;
+  src: url("_KleeOne-SemiBold.ttf");
 }
 
 @font-face {
-    font-family: Gothic;
-    src: url("_Hiragino Kaku Gothic ProN W3.otf");
+  font-family: notosansjp;
+  src: url("_NotoSansJP.ttf");
 }
 
+@font-face {
+  font-family: notoserifjp;
+  src: url("_NotoSerifJP.ttf");
+}
 
 /* Custom Variables for Styling */
 :root {
@@ -22,8 +25,8 @@
   --fast-transition: 0.2s ease;
   
   /* Fonts */
-  --sans: Klee, notosansjp, Noto Sans JP;
-  --serif: Gothic, Klee One SemiBold, notoserifjp, Noto Serif JP;
+  --sans: hiragino kaku gothic proN, notosansjp, Noto Sans JP;
+  --serif: klee, Klee One SemiBold, notoserifjp, Noto Serif JP;
   
   /* ===== COLORS ===== */
   /* Theme Colors */
@@ -72,6 +75,7 @@
   --notes-default-expanded:          false; /* "true" to show notes immediately */
   --collect-glossary-images:         true;  /* "false" to disable image collection */
   --collect-diagram-images:          true;  /* "false" to disable image collection from diagram*/
+
 
   /* Spacing Scale */
   --spacing-xs: 2px;

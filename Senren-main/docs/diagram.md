@@ -1,10 +1,16 @@
-# Diagram
+# Stroke order diagram
+## Preview
+![Diagram preview](assets/images/diagram_demo.gif)
 
-Add-on: [Kanji Colorizer (stroke order diagrams)](https://ankiweb.net/shared/info/1964372878)
+## Description
+Add stroke order diagram to picture container. 
+This feature is optional, must have add-on is: [Kanji Colorizer (stroke order diagrams)](https://ankiweb.net/shared/info/1964372878)
 
-## Configure add-on
-Go to: Tools -> Add-ons -> Kanji Colorizer stroke order diagrams -> Config 
-Your configuration should look like this.
+## Add-on configuration
+The 3 most important fields are:
+- dst-field: destination field, where your diagrams will be saved
+- model: Senren, notetype's name
+- src-field: source field, where your word at. 
 ```
 {
     "diagrammed-characters": "auto",
@@ -20,8 +26,3 @@ Your configuration should look like this.
     "value": 0.75
 }
 ```
-Most IMPORTANT fields are: dst-field, model, src-field. 
-- dst-field: destination field meaning where the diagram will be added.
-- model: your notetype's name.
-- src-field: source field, where your word at.
-The other field you can read add-on instruction to customize by yourself or keep the same as mine. 
