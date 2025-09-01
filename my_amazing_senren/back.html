@@ -634,7 +634,7 @@
           }
         }
 
-        // Priority 4: Definition
+                // Priority 4: Definition
         if (!initialStateSet && hasDefinition) {
           initialIndex = currentVisibleItems.findIndex(
             (item) => item.type === "definition"
@@ -644,7 +644,7 @@
           }
         }
 
-        // Priority 5: Glossary
+                // Priority 5: Glossary
         if (!initialStateSet && visibleGlossaryItems.length > 0) {
           initialIndex = currentVisibleItems.findIndex(
             (item) => item.type === "glossary"
@@ -654,6 +654,8 @@
             initialStateSet = true;
           }
         }
+
+
 
         if (!initialStateSet) {
           if (currentVisibleItems.length > 0) initialIndex = 0;
